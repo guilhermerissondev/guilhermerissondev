@@ -1,9 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png" />
-    <img src="assets/header.png" alt="Guilherme Risson — Desenvolvedor Backend Python. FastAPI, PostgreSQL, otimização e sistemas em produção." width="100%" />
-  </picture>
-</p>
+<h1 align="center">Guilherme Risson</h1>
 
 <p align="center">
   <em>Desenvolvedor Backend Python · 🌎 100% Remoto (Brasil) · Engenharia de Software (UNINTER)</em>
