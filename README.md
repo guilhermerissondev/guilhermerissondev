@@ -6,7 +6,7 @@
 
 <p align="center">
   <code>Python</code> • <code>FastAPI</code> • <code>PostgreSQL</code> • <code>DuckDB</code> • <code>Docker</code><br/>
-  <code>TypeScript</code> • <code>OR-Tools</code> • <code>GitHub Actions</code> • <code>Data Systems</code> • <code>Applied AI</code>
+  <code>GCP</code> • <code>TypeScript</code> • <code>OR-Tools</code> • <code>GitHub Actions</code> • <code>Applied AI</code>
 </p>
 
 <p align="center">
