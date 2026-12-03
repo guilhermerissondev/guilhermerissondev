@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.png" alt="Guilherme Risson, Backend Engineer. Python APIs, 26M+ row data systems and applied AI." width="100%"></p>
+<p align="center"><img src="assets/header.png" alt="Guilherme Risson, Backend Engineer. Production APIs, decision engines and high-volume pipelines." width="100%"></p>
 
 <p align="center">
   <em>Backend Engineer · 🌎 Brazil &amp; Worldwide (Remote) · Data Systems &amp; Applied AI</em>
