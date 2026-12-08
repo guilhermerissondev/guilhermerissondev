@@ -22,7 +22,7 @@
 ### 🧠 About me
 
 - ⚙️ Building production Python backend, optimization and data systems at:
-  - **Vitru Educação** (UniCesumar & Uniasselvi): cut instructor allocation from weeks in spreadsheets to minutes (~200 instructors, 350+ classes/module, FastAPI + OR-Tools CP-SAT) and built a 26M+ row forecasting pipeline in DuckDB/Parquet with 50 automated quality gates.
+  - **Vitru Educação** (UniCesumar & Uniasselvi): architected the production instructor allocation optimizer (~200 instructors, 350+ classes/module, FastAPI + OR-Tools CP-SAT), built a 26M+ row forecasting pipeline in DuckDB/Parquet with 50 automated quality gates, and maintain a 4-layer auditable weekly curriculum pipeline (Python, SQL Server) plus 1M–40M+ row Python audit migrations.
 - 🎓 Postgraduate degree in Data Science, B.Sc. in Civil Engineering, currently pursuing a B.Sc. in Software Engineering (UNINTER).
 - 🌎 Open to remote backend engineering roles with teams in Brazil and internationally (daily overlap with North America and Europe).
 
@@ -33,7 +33,7 @@
 - [**procurement-triage-service**](https://github.com/guilhermerissondev/procurement-triage-service): verifiable public-tender extraction API over 17,860 PNCP documents ($0.028/doc, p50 12.1s, 61 CI tests). `FastAPI`, `Python`, `Docker`, `LLM`.
 - [**guia-do-mercado**](https://github.com/guilhermerissondev/guia-do-mercado): shared grocery list Telegram bot with regional price ranges across 508 IBGE regions and 20 chains. `Python`, `TypeScript`, `PostgreSQL`, `Supabase`. ([Live demo](https://guilhermerissondev.github.io/demo/guia-do-mercado/))
 
-<sub>More work: [Job Hunters](https://job-hunters-ebon.vercel.app) (explainable job-matching SaaS with FastAPI &amp; PostgreSQL/pgvector) · [regulatory-rag-eval](https://github.com/guilhermerissondev/regulatory-rag-eval) (hybrid RAG evaluation over 294 BACEN norms, MRR 0.361 → 0.644) · [tiktok-viral-generator](https://github.com/guilhermerissondev/tiktok-viral-generator) (grounded multi-agent pipeline, 691 offline tests)</sub>
+<sub>More work: [Job Hunters](https://job-hunters-ebon.vercel.app) (explainable job-matching SaaS with FastAPI &amp; PostgreSQL/pgvector) · [regulatory-rag-eval](https://github.com/guilhermerissondev/regulatory-rag-eval) (hybrid RAG evaluation over 294 BACEN norms, MRR 0.361 → 0.644)</sub>
 
 <p align="center">
   <em>Building production systems, learning and sharing it along the way.</em> ☕
