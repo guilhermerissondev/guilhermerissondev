@@ -25,7 +25,7 @@
 - **Vitru Educação (UniCesumar & Uniasselvi — Analista de Dados Pleno):**
   - Arquitetei e mantenho em produção o sistema de alocação docente (~200 docentes e 350+ turmas/módulo), reduzindo um processo de semanas em planilhas para minutos com **FastAPI**, **OR-Tools CP-SAT** e **React/TypeScript**.
   - Construí o pipeline de projeção da base de alunos 2027 (**Python, DuckDB, Parquet**, 26M+ linhas) em camadas Bronze/Silver/Gold com cache incremental por hash e 50 *quality gates* automáticos.
-  - Mantenho o pipeline semanal auditável de matrizes curriculares (**Python, SQL Server**, 6 layouts e 4 camadas de validação), além de auditorias de 1M–40M+ linhas e simuladores operacionais interativos junto a gestores e diretoria.
+  - Estruturei e operei o pipeline auditável de matrizes curriculares durante a adequação ao Novo Marco Regulatório (**Python, SQL Server**, 6 layouts e 4 camadas de validação — entregue e concluído junto à área), além de auditorias de 1M–40M+ linhas e simuladores operacionais interativos junto a gestores e diretoria.
 - Formação em **Engenharia de Software (UNINTER, em curso)**, **AI Software Engineer 4.0 (Data Science Academy — conclusão em 02/2027)**, **Google Cloud Computing Foundations LatAm (em curso)**, pós-graduação em **Ciência de Dados (UniCesumar)** e bacharelado em **Engenharia Civil (FAI)**.
 - Aberto a oportunidades **remotas no Brasil** como **Engenheiro de Software / Software Engineer (Full-Stack ou Backend)**.
 
