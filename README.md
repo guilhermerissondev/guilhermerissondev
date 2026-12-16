@@ -1,41 +1,56 @@
-<h1 align="center">Guilherme Risson</h1>
+# Olá, eu sou o Guilherme Risson
 
-<p align="center">
-  <em>Software Engineer · Aplicações web, sistemas de dados e IA aplicada em produção</em>
-</p>
+**Engenheiro de Dados (Data Engineer) · Software-First**  
+Pipelines em escala · Qualidade de Dados · Arquiteturas Auditáveis · IA Aplicada  
+`Python` · `SQL` · `DuckDB` · `Parquet` · `PostgreSQL (pgvector)` · `SQL Server` · `Docker` · `GCP` · `GitHub Actions`
 
-<p align="center">
-  <code>Python</code> • <code>TypeScript</code> • <code>FastAPI</code> • <code>React</code> • <code>Next.js</code><br/>
-  <code>PostgreSQL</code> • <code>Docker</code> • <code>GCP</code> • <code>GitHub Actions</code> • <code>OR-Tools</code> • <code>LLMs &amp; RAG</code>
-</p>
-
-<p align="center">
-  <a href="https://guilhermerissondev.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-123F8F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/></a>
-  <a href="https://www.linkedin.com/in/guilhermerisson/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:guilhermerisson@icloud.com"><img src="https://img.shields.io/badge/guilhermerisson@icloud.com-1B2632?style=for-the-badge&logo=icloud&logoColor=white" alt="Email"/></a>
-  <a href="https://guilhermerissondev.github.io/cv-guilherme-risson.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo%20PT-3B4252?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Currículo PT"/></a>
-  <a href="https://guilhermerissondev.github.io/cv-guilherme-risson-en.pdf"><img src="https://img.shields.io/badge/Resume%20EN-4C566A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume EN"/></a>
-</p>
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-guilhermerissondev.github.io-111827?style=flat-square)](https://guilhermerissondev.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-guilhermerisson-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermerisson/)
+[![CV PT-BR](https://img.shields.io/badge/CV-Portugu%C3%AAs-374151?style=flat-square)](https://guilhermerissondev.github.io/cv-guilherme-risson.pdf)
+[![CV EN](https://img.shields.io/badge/CV-English-374151?style=flat-square)](https://guilhermerissondev.github.io/cv-guilherme-risson-en.pdf)
+[![Email](https://img.shields.io/badge/Email-guilhermerisson%40icloud.com-4B5563?style=flat-square)](mailto:guilhermerisson@icloud.com)
 
 ---
 
-### Sobre mim
+### Entregas em produção (Vitru Educação — Analista de Dados Pleno)
 
-- Desenvolvo aplicações web, APIs, pipelines de dados e ferramentas com IA em produção, do levantamento do problema com quem usa o sistema até o deploy.
-- **Vitru Educação (UniCesumar e Uniasselvi, Analista de Dados Pleno):**
-  - Criei e mantenho o sistema de alocação docente (~200 docentes e 350+ turmas por módulo) com **FastAPI**, **OR-Tools CP-SAT** e **React/TypeScript**. O processo, que levava semanas em planilhas, hoje roda em minutos.
-  - Construí o pipeline de projeção da base de alunos 2027 (**Python, DuckDB, Parquet**, 26M+ linhas) em camadas Bronze/Silver/Gold, com cache incremental por hash e 50 checagens automáticas antes da publicação.
-  - Estruturei e operei o pipeline auditável de matrizes curriculares durante a adequação ao Novo Marco Regulatório (**Python, SQL Server**, 6 layouts e 4 camadas de validação, projeto entregue e encerrado junto à área). Também migrei auditorias de 1M a 40M+ linhas de Power Query para Python e reescrevi simuladores operacionais com gestores e diretoria.
-- Formação: **Engenharia de Software (UNINTER, em curso)**, **AI Software Engineer 4.0 (Data Science Academy, conclusão em 02/2027)**, **Google Cloud Computing Foundations LatAm (em curso)**, pós-graduação em **Ciência de Dados (UniCesumar)** e bacharelado em **Engenharia Civil (FAI)**.
-- Busco oportunidades **remotas no Brasil** como **Engenheiro de Software / Software Engineer (Full-Stack ou Backend)**.
+- **Projeção da Base de Alunos 2027 (26M+ linhas):** arquitetura e implementação de pipeline em **Python, DuckDB e Parquet** integrando 10+ fontes em camadas **Bronze / Silver / Gold**, com cache incremental por hash e **50 validações automáticas** antes da publicação.
+- **Matrizes Curriculares e Auditorias em Escala (1M–40M+ linhas):** pipeline auditável do Novo Marco Regulatório em **Python e Microsoft SQL Server** (6 layouts, 4 camadas de validação — entregue e encerrado com a área) e migração de auditorias de Power Query para Python.
+- **Simulação e Modelagem Preditiva:** reescrita do simulador de aulas práticas × tutores em Python/Marimo e redução do WAPE de demanda de **0,44 para 0,20** (6 origens de backtest).
+- **Sistema de Alocação Docente (Engenharia Aplicada):** aplicação web em produção (**FastAPI, OR-Tools CP-SAT e React/TypeScript**) que reduziu de semanas em planilhas para minutos a alocação de ~200 docentes em 350+ turmas/módulo.
+- **Base Industrial (Linoforte Móveis, 2022–2025):** 3,5 anos em operação fabril com parametrização CAD/CAM (**Libellula**) para otimização de corte CNC, controle de qualidade na bordagem, KPIs produtivos e redução de desperdícios.
+
+---
 
 ### Projetos em destaque
 
-- [**teacher-allocation-optimizer**](https://github.com/guilhermerissondev/teacher-allocation-optimizer): motor auditável de alocação docente com solver OR-Tools CP-SAT, simulação de cenários e dashboard web. `FastAPI`, `OR-Tools`, `React`, `TypeScript`. ([Demo ao vivo](https://guilhermerissondev.github.io/demo/teacher-allocation/#/dashboard))
-- [**social-dev**](https://github.com/guilhermerissondev/social-dev): rede social federada para desenvolvedores em monorepo TypeScript, com testes integrados em PostgreSQL real, E2E, CI e ADRs. `TypeScript`, `Next.js`, `Hono`, `PostgreSQL`, `Drizzle`, `Docker`.
-- [**guia-do-mercado**](https://github.com/guilhermerissondev/guia-do-mercado): bot de Telegram com lista de compras compartilhada e faixas de preço em 508 regiões do IBGE e 20 redes (~316 mil preços/semana). `Python`, `TypeScript`, `grammY`, `PostgreSQL`, `Supabase`. ([Demo ao vivo](https://guilhermerissondev.github.io/demo/guia-do-mercado/))
-- [**procurement-triage-service**](https://github.com/guilhermerissondev/procurement-triage-service): API FastAPI em Docker para triagem e extração verificável sobre 17.860 editais do PNCP (96,7% de cobertura com citação exata, US$ 0,028 por edital, p50 de 12,1s e 61 testes em CI). `Python`, `FastAPI`, `Docker`, `LLMs`.
-- [**silent-data-defects**](https://github.com/guilhermerissondev/silent-data-defects): validador de qualidade de dados que ordena defeitos por impacto na decisão e emite contratos YAML auto-verificados (25x mais rápido e 24x menos RAM que `ydata-profiling`). `Python`, `DuckDB`, `Parquet`.
-- [**regulatory-rag-eval**](https://github.com/guilhermerissondev/regulatory-rag-eval): suíte determinística de avaliação de busca híbrida e RAG sobre 294 normativos do BACEN (MRR de 0,361 para 0,644). `Python`, `RAG`, `BM25 + Embeddings`.
+| Projeto | O que entrega | Stack principal |
+| :--- | :--- | :--- |
+| [**silent-data-defects**](https://github.com/guilhermerissondev/silent-data-defects) | Motor de qualidade de dados que ordena defeitos por impacto na decisão e emite contratos YAML verificados para CI (**25× mais rápido** que `ydata-profiling` em 5M linhas). | `Python` · `DuckDB` · `Parquet` · `YAML` · `pytest` |
+| [**procurement-triage-service**](https://github.com/guilhermerissondev/procurement-triage-service) | Pipeline e API de triagem sobre **17.860 editais do PNCP** com extração verificada por citação literal (96,7% cobertura) e 61 testes em CI. | `Python` · `FastAPI` · `Docker` · `LLMs` · `GitHub Actions` |
+| [**teacher-allocation-optimizer**](https://github.com/guilhermerissondev/teacher-allocation-optimizer) | Motor auditável de otimização e simulação de cenários de alocação docente ([demo ao vivo](https://guilhermerissondev.github.io/demo/teacher-allocation/)). | `Python` · `FastAPI` · `OR-Tools CP-SAT` · `React` · `TypeScript` |
+| [**regulatory-rag-eval**](https://github.com/guilhermerissondev/regulatory-rag-eval) | Suíte determinística de avaliação RAG e busca híbrida sobre **294 normativos do BACEN** (MRR de 0,361 → 0,644). | `Python` · `NLP` · `RAG` · `Embeddings` · `Evaluation` |
+| [**guia-do-mercado**](https://github.com/guilhermerissondev/guia-do-mercado) | Pipeline de coleta e normalização de **~316 mil preços/semana** em 508 regiões do IBGE e 20 redes + bot no Telegram. | `Python` · `PostgreSQL` · `Supabase` · `pg_cron` · `TypeScript` |
+| [**Job Hunters**](https://job-hunters-ebon.vercel.app/) *(SaaS no ar)* | Coleta e deduplicação multi-fonte de **~98 mil vagas em 649 fontes**, busca vetorial e agentes com verificação literal (380 testes, 21 ADRs). | `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `GitHub Actions` |
 
-<sub>Mais projetos: [Job Hunters](https://job-hunters-ebon.vercel.app) (SaaS de matching explicável de vagas com FastAPI, PostgreSQL/pgvector e Next.js, ~98 mil vagas, 380 testes e 21 ADRs)</sub>
+---
+
+### Stack técnica
+
+- **Dados & Bancos:** Python · SQL · DuckDB · Parquet · PostgreSQL (`pgvector`) · Microsoft SQL Server · ETL · Modelagem e Qualidade de Dados
+- **Engenharia & CI/CD:** FastAPI · APIs REST · `pytest` · Docker · GitHub Actions · Contratos de Dados · TypeScript / React *(apoio)*
+- **Cloud & IA Aplicada:** Google Cloud Platform (GCP) · LLMs · RAG · OR-Tools
+
+---
+
+### Formação e Certificações
+
+- **Pós-graduação em Ciência de Dados** — UniCesumar *(concluída, 2026)*
+- **Bacharelado em Engenharia de Software** — UNINTER *(em andamento, 2026–2030)*
+- **Bacharelado em Engenharia Civil** — FAI *(concluído, 2021–2025)*
+- **Google Cloud Computing Foundations (LatAm)** — Google Cloud *(em andamento)*
+- **AI Software Engineer 4.0 (360h)** — Data Science Academy *(conclusão prevista: 02/2027)*
+
+---
+
+> Aberto a oportunidades como **Engenheiro de Dados / Data Engineer / Analytics Engineer** — **Remoto (Brasil)** ou região de **Navegantes / Itajaí – SC**.
