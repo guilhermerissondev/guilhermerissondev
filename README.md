@@ -53,4 +53,4 @@ Pipelines em escala · Qualidade de Dados · Arquiteturas Auditáveis · IA Apli
 
 ---
 
-> Aberto a oportunidades como **Engenheiro de Dados / Data Engineer / Analytics Engineer** — **Remoto (Brasil)** ou região de **Navegantes / Itajaí – SC**.
+> Aberto a oportunidades como **Engenheiro de Dados / Data Engineer / Analytics Engineer**
