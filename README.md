@@ -31,7 +31,6 @@ Pipelines em escala · Qualidade de Dados · Arquiteturas Auditáveis · IA Apli
 | [**teacher-allocation-optimizer**](https://github.com/guilhermerissondev/teacher-allocation-optimizer) | Motor auditável de otimização e simulação de cenários de alocação docente ([demo ao vivo](https://guilhermerissondev.github.io/demo/teacher-allocation/)). | `Python` · `FastAPI` · `OR-Tools CP-SAT` · `React` · `TypeScript` |
 | [**regulatory-rag-eval**](https://github.com/guilhermerissondev/regulatory-rag-eval) | Suíte determinística de avaliação RAG e busca híbrida sobre **294 normativos do BACEN** (MRR de 0,361 → 0,644). | `Python` · `NLP` · `RAG` · `Embeddings` · `Evaluation` |
 | [**guia-do-mercado**](https://github.com/guilhermerissondev/guia-do-mercado) | Pipeline de coleta e normalização de **~316 mil preços/semana** em 508 regiões do IBGE e 20 redes + bot no Telegram. | `Python` · `PostgreSQL` · `Supabase` · `pg_cron` · `TypeScript` |
-| [**Job Hunters**](https://job-hunters-ebon.vercel.app/) *(SaaS no ar)* | Coleta e deduplicação multi-fonte de **~98 mil vagas em 649 fontes**, busca vetorial e agentes com verificação literal (380 testes, 21 ADRs). | `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `GitHub Actions` |
 
 ---
 
