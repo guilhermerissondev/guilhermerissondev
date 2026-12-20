@@ -14,7 +14,7 @@ Pipelines em escala · Qualidade de Dados · Arquiteturas Auditáveis · IA Apli
 
 ### Entregas em produção (Vitru Educação — Analista de Dados Pleno)
 
-- **Projeção da Base de Alunos 2027 (26M+ linhas):** arquitetura e implementação de pipeline em **Python, DuckDB e Parquet** integrando 10+ fontes em camadas **Bronze / Silver / Gold**, com cache incremental por hash, **50 validações automáticas** antes da publicação e integração ao **Power BI** e painel em **Streamlit**.
+- **Projeção da Base de Alunos 2027 (26M+ linhas):** arquitetura e implementação de pipeline em **Python, DuckDB e Parquet** integrando 10+ fontes em camadas **Bronze / Silver / Gold**, com agendamento diário/por ciclo, cache incremental por hash, **50 validações automáticas** e consumo pelo time (analistas e gestão) em **Power BI** e painel **Streamlit**.
 - **Matrizes Curriculares e Auditorias em Escala (1M–40M+ linhas):** pipeline auditável do Novo Marco Regulatório em **Python e Microsoft SQL Server** (6 layouts, 4 camadas de validação — entregue e encerrado com a área) e migração de auditorias de Power Query para Python.
 - **Simulação e Modelagem Preditiva:** reescrita do simulador de aulas práticas × tutores em Python/Marimo e redução do WAPE de demanda de **0,44 para 0,20** (6 origens de backtest).
 - **Sistema de Alocação Docente (Engenharia Aplicada):** aplicação web em produção (**FastAPI, OR-Tools CP-SAT e React/TypeScript**) que reduziu de semanas em planilhas para minutos a alocação de ~200 docentes em 350+ turmas/módulo.
