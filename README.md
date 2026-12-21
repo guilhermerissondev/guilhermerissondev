@@ -1,7 +1,7 @@
 # Olá, eu sou o Guilherme Risson
 
 **Engenheiro de Dados (Data Engineer) · Software-First**  
-Pipelines em escala · Qualidade de Dados · Arquiteturas Auditáveis · IA Aplicada  
+Pipelines em escala · Arquitetura Medalhão · Qualidade e Contratos de Dados · CI/CD  
 `Python` · `SQL` · `DuckDB` · `Parquet` · `PostgreSQL (pgvector)` · `SQL Server` · `Docker` · `GCP` · `GitHub Actions`
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-guilhermerissondev.github.io-111827?style=flat-square)](https://guilhermerissondev.github.io/)
@@ -26,11 +26,11 @@ Pipelines em escala · Qualidade de Dados · Arquiteturas Auditáveis · IA Apli
 
 | Projeto | O que entrega | Stack principal |
 | :--- | :--- | :--- |
-| [**silent-data-defects**](https://github.com/guilhermerissondev/silent-data-defects) | Motor de qualidade de dados que ordena defeitos por impacto na decisão e emite contratos YAML verificados para CI (**25× mais rápido** que `ydata-profiling` em 5M linhas). | `Python` · `DuckDB` · `Parquet` · `YAML` · `pytest` |
-| [**procurement-triage-service**](https://github.com/guilhermerissondev/procurement-triage-service) | Pipeline e API de triagem sobre **17.860 editais do PNCP** com extração verificada por citação literal (96,7% cobertura) e 61 testes em CI. | `Python` · `FastAPI` · `Docker` · `LLMs` · `GitHub Actions` |
-| [**teacher-allocation-optimizer**](https://github.com/guilhermerissondev/teacher-allocation-optimizer) | Motor auditável de otimização e simulação de cenários de alocação docente ([demo ao vivo](https://guilhermerissondev.github.io/demo/teacher-allocation/)). | `Python` · `FastAPI` · `OR-Tools CP-SAT` · `React` · `TypeScript` |
-| [**regulatory-rag-eval**](https://github.com/guilhermerissondev/regulatory-rag-eval) | Suíte determinística de avaliação RAG e busca híbrida sobre **294 normativos do BACEN** (MRR de 0,361 → 0,644). | `Python` · `NLP` · `RAG` · `Embeddings` · `Evaluation` |
-| [**guia-do-mercado**](https://github.com/guilhermerissondev/guia-do-mercado) | Pipeline de coleta e normalização de **~316 mil preços/semana** em 508 regiões do IBGE e 20 redes + bot no Telegram. | `Python` · `PostgreSQL` · `Supabase` · `pg_cron` · `TypeScript` |
+| [**silent-data-defects**](https://github.com/guilhermerissondev/silent-data-defects) | Motor de qualidade de dados que ordena defeitos por impacto na decisão e emite contratos YAML verificados (**25× mais rápido** e 24× menos RAM que `ydata-profiling` em 5M linhas). | `Python` · `DuckDB` · `Parquet` · `YAML` |
+| [**guia-do-mercado**](https://github.com/guilhermerissondev/guia-do-mercado) | Pipeline semanal de coleta e normalização de **~316 mil preços/semana** em 508 regiões do IBGE e 20 redes + bot no Telegram. | `Python` · `PostgreSQL` · `Supabase` · `pg_cron` · `TypeScript` |
+| [**procurement-triage-service**](https://github.com/guilhermerissondev/procurement-triage-service) | Pipeline de ingestão, validação textual (96,7% cobertura) e API sobre **17.860 editais do PNCP** com **61 testes em CI**. | `Python` · `FastAPI` · `Docker` · `pytest` · `GitHub Actions` |
+| [**teacher-allocation-optimizer**](https://github.com/guilhermerissondev/teacher-allocation-optimizer) | Motor auditável de otimização e simulação de cenários com contrato de dados ([demo ao vivo](https://guilhermerissondev.github.io/demo/teacher-allocation/)). | `Python` · `FastAPI` · `OR-Tools CP-SAT` · `React` · `TypeScript` |
+| [**regulatory-rag-eval**](https://github.com/guilhermerissondev/regulatory-rag-eval) | Pipeline de auditoria de vigência por artigo e avaliação determinística de busca híbrida sobre **294 normativos do BACEN** (MRR 0,361 → 0,644; 47 testes em CI). | `Python` · `NLP` · `BM25` · `RAG` · `pytest` |
 
 ---
 
